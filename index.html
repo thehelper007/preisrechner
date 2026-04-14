@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reinigungspreisrechner — Demo</title>
+  <style>
+    /* Host page styles — should NOT leak into widget */
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background: #f0f0f0;
+      color: red;
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    h1 {
+      color: purple;
+      text-align: center;
+    }
+    button {
+      background: orange !important;
+    }
+    input {
+      border: 5px solid green !important;
+    }
+  </style>
+</head>
+<body>
+  <h1>Host-Seite (Styles dürfen NICHT ins Widget leaken)</h1>
+  <p>Diese Seite hat Comic Sans, roten Text, orangene Buttons und grüne Inputs. Nichts davon sollte den Rechner beeinflussen.</p>
+  <hr />
+
+  <div id="calculator-container"></div>
+
+  <script type="module" src="/src/index.jsx" data-container="#calculator-container"></script>
+</body>
+</html>
